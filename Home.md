@@ -7,7 +7,7 @@ Javascript, HTML, CSS, React, React-Router, SCSS/SASS, Axios
 
 ## Back-End
 
-<img src="http://img.shields.io/badge/-red?style=for-the-badge&logo=Amazon AWS">
+<img src="http://img.shields.io/badge/Express-red?style=for-the-badge">
 <img src="http://img.shields.io/badge/Sequelize-red?style=for-the-badge&logo=Amazon AWS">
 <img src="http://img.shields.io/badge/MySQL-red?style=for-the-badge&logo=Amazon AWS">
 
