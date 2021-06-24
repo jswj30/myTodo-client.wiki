@@ -6,7 +6,10 @@
 Javascript, HTML, CSS, React, React-Router, SCSS/SASS, Axios
 
 ## Back-End
-Express, Sequelize, MySQL, 
+
+<img src="http://img.shields.io/badge/-red?style=for-the-badge&logo=Amazon AWS">
+<img src="http://img.shields.io/badge/Sequelize-red?style=for-the-badge&logo=Amazon AWS">
+<img src="http://img.shields.io/badge/MySQL-red?style=for-the-badge&logo=Amazon AWS">
 
 ## Deployment
 
@@ -16,6 +19,3 @@ Express, Sequelize, MySQL,
 <img src="http://img.shields.io/badge/CloudFront-FFC314?style=for-the-badge&logo=Amazon AWS">
 <img src="http://img.shields.io/badge/ELB-FF6A89?style=for-the-badge&logo=Amazon AWS">
 
-
-<img src="https://img.shields.io/github/followers/jswj30?style=social">
-<img src="https://img.shields.io/badge/<LABEL>-<MESSAGE>-<COLOR>">
