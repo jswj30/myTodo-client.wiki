@@ -10,7 +10,7 @@ Express, Sequelize, MySQL,
 
 ## Deployment
 S3, EC2, Route53, CloudFront, ELB
-<img src="http://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=Amazon S3">
+<img src="http://img.shields.io/badge/S3-red?style=for-the-badge&logo=Amazon S3">
 
 
 
