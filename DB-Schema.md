@@ -1,3 +1,3 @@
 # DB Schema
-<br>
-![dav](file:///home/jswj30/myTodo/myTodo_DBSchema.png)
+
+![](./jswj30/myTodo/myTodo_DBSchema.png)
