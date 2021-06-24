@@ -12,9 +12,9 @@ Express, Sequelize, MySQL,
 
 <img src="http://img.shields.io/badge/S3-red?style=for-the-badge&logo=Amazon AWS">
 <img src="http://img.shields.io/badge/EC2-232F3E?style=for-the-badge&logo=Amazon AWS">
-<img src="http://img.shields.io/badge/Route53-232F3E?style=for-the-badge&logo=Amazon AWS">
-<img src="http://img.shields.io/badge/CloudFront-232F3E?style=for-the-badge&logo=Amazon AWS">
-<img src="http://img.shields.io/badge/ELB-232F3E?style=for-the-badge&logo=Amazon AWS">
+<img src="http://img.shields.io/badge/Route53-28288C?style=for-the-badge&logo=Amazon AWS">
+<img src="http://img.shields.io/badge/CloudFront-383A3F?style=for-the-badge&logo=Amazon AWS">
+<img src="http://img.shields.io/badge/ELB-FF6A89?style=for-the-badge&logo=Amazon AWS">
 
 
 <img src="https://img.shields.io/github/followers/jswj30?style=social">
