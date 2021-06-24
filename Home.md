@@ -4,13 +4,13 @@
 
 ## Front-End
 
-<img src="http://img.shields.io/badge/Javascript-F8D210?style=for-the-badge&logo=Amazon AWS">
-<img src="http://img.shields.io/badge/HTML-00A8A8?style=for-the-badge&logo=Amazon AWS">
-<img src="http://img.shields.io/badge/CSS-04D4F0?style=for-the-badge&logo=Amazon AWS">
-<img src="http://img.shields.io/badge/React-D5D5C0?style=for-the-badge&logo=Amazon AWS">
-<img src="http://img.shields.io/badge/React-Router-2EB5E0?style=for-the-badge&logo=Amazon AWS">
-<img src="http://img.shields.io/badge/SCSS/SASS-FAD7E0?style=for-the-badge&logo=Amazon AWS">
-<img src="http://img.shields.io/badge/Axios-FA26A0?style=for-the-badge&logo=Amazon AWS">
+<img src="http://img.shields.io/badge/Javascript-F8D210?style=for-the-badge&logo=JavaScript">
+<img src="http://img.shields.io/badge/HTML-00A8A8?style=for-the-badge&logo=HTML5">
+<img src="http://img.shields.io/badge/CSS-04D4F0?style=for-the-badge&logo=CSS3">
+<img src="http://img.shields.io/badge/React-D5D5C0?style=for-the-badge&logo=React">
+<img src="http://img.shields.io/badge/React-Router-2EB5E0?style=for-the-badge&logo=React Router">
+<img src="http://img.shields.io/badge/SCSS/SASS-FAD7E0?style=for-the-badge">
+<img src="http://img.shields.io/badge/Axios-FA26A0?style=for-the-badge">
 
 ## Back-End
 
