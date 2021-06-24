@@ -1,1 +1,2 @@
-# Todo List 웹 페이지 myTodo의 클라이언트 Repository입니다.
+# Todo List 관리 웹 서비스 MyTodo입니다.
+
