@@ -1,6 +1,7 @@
-+ [Home](https://github.com/jswj30/myTodo-client/wiki)
-* [Home](https://github.com/jswj30/myTodo-client/wiki)
-* 개발자
-+ 개발자
- + **개발자**
-* [Rule](https://github.com/jswj30/myTodo-client/wiki/Rule)
++ **소개**
+ + [Home](https://github.com/jswj30/myTodo-client/wiki)
+ + [Rule](https://github.com/jswj30/myTodo-client/wiki/Rule)
++ **기획**
+ + DB Schema
+ + Flow Chat
+ + Server-Side Flow Chat 
