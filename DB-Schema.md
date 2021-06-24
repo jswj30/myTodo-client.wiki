@@ -1,3 +1,4 @@
 # DB Schema
 
-![](./myTodo/myTodo_DBSchema.png)
+![test](myTodo_DBSchema.png)
+<img src="file://home/jswj30/myTodo/myTodo_DBSchema.png">
