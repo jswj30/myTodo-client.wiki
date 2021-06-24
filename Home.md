@@ -9,4 +9,4 @@
 
 ## Deployment
 
-<https://img.shields.io/github/followers/jswj30?style=social>
+<img src="https://img.shields.io/github/followers/jswj30?style=social">
