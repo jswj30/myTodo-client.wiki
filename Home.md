@@ -2,11 +2,17 @@
 
 # 다음의 기술을 사용해서 만들었습니다.
 
-## Front
-(https://img.shields.io/badge/<LABEL>-<MESSAGE>-<COLOR>)
+## Front-End
+Javascript, HTML, CSS, React, React-Router, SCSS/SASS, Axios
 
-## Back
+## Back-End
+Express, Sequelize, MySQL, 
 
 ## Deployment
+S3, EC2, Route53, CloudFront, ELB
+<img src="http://img.shields.io/badge/-S3-red?style=flat&logo=#569A31">
+
+
 
 <img src="https://img.shields.io/github/followers/jswj30?style=social">
+<img src="https://img.shields.io/badge/<LABEL>-<MESSAGE>-<COLOR>">
