@@ -7,9 +7,9 @@ Javascript, HTML, CSS, React, React-Router, SCSS/SASS, Axios
 
 ## Back-End
 
-<img src="http://img.shields.io/badge/Express-0A6E0A?style=for-the-badge">
-<img src="http://img.shields.io/badge/Sequelize-FFF0F5?style=for-the-badge">
-<img src="http://img.shields.io/badge/MySQL-383A3F?style=for-the-badge&logo=MySQL">
+<img src="http://img.shields.io/badge/Express-F652A0?style=for-the-badge">
+<img src="http://img.shields.io/badge/Sequelize-4C5270?style=for-the-badge">
+<img src="http://img.shields.io/badge/MySQL-36EEE0?style=for-the-badge&logo=MySQL">
 
 ## Deployment
 
