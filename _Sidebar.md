@@ -4,4 +4,3 @@
 + 기획
   + **[DB Schema](https://github.com/jswj30/myTodo-client/wiki/DB-Schema)**
   + **[Flow Chat](https://github.com/jswj30/myTodo-client/wiki/Flow-Chat)**
-  + **[Server-Side Flow Chat](https://github.com/jswj30/myTodo-client/wiki/Server-Side-Flow-Chat)** 
