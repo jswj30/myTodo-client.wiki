@@ -1,1 +1,1 @@
-![Server-Side Flow Chart](./image/myTodo_Sever_FlowChart.jpg)
+<img src="https://raw.githubusercontent.com/jswj30/myTodo-client/dev/image/myTodo_Sever_FlowChart.jpg">
